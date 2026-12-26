@@ -1,0 +1,36 @@
+{
+  "n": 20,
+  "raw_correct": 17,
+  "guarded_correct": 17,
+  "format_or_length": 0,
+  "rejected_nonempty": 3,
+  "unknown_raw_abstain": 4,
+  "unknown_guarded_abstain": 4,
+  "wall_s": 6.217000000000553,
+  "median_s": 0.29649999999855936,
+  "peak_mib": 7639.0,
+  "peak_c": 56.74,
+  "final_idle": [
+    {
+      "used_mib": 878.0,
+      "total_mib": 16303.0,
+      "util": 2.0,
+      "temp": 46.07,
+      "watts": 51.73
+    },
+    {
+      "used_mib": 878.0,
+      "total_mib": 16303.0,
+      "util": 1.0,
+      "temp": 45.29,
+      "watts": 40.94
+    },
+    {
+      "used_mib": 878.0,
+      "total_mib": 16303.0,
+      "util": 2.0,
+      "temp": 45.23,
+      "watts": 38.42
+    }
+  ]
+}
